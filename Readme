@@ -5,3 +5,9 @@ Esse projeto foi feito em ambiente controlado, utilizando maquinas virtuais com 
 O sistema operacional usado foi o Windows 10 Pro 22H2.
 
 O aplicativo usado para criar os scripts foi o Visual Studio Code.
+
+Na pasta Testware se encontra o projeto de simulação de malware o qual encrypta os dados e gera um arquivo de texto exigindo resgate, os arquivos usados foram um documento de texto e uma imagem
+
+Na pasta teclado está o script do keylogger assim como scrtipt que envia os dados do Log para um email de teste.
+
+Na pasta images esão os prints do desenvolvimento desta atividade.
