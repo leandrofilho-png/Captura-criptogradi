@@ -1,1 +1,7 @@
 Este projeto basico foi feito para a conclusão do curso de Cibersegurança fornecido pela DIO, neste projeto foram feitos os scripts que simulam um malware e um keylogger, monstrando como mesmo um codigo tão simples pode causar estragos graves.
+
+Esse projeto foi feito em ambiente controlado, utilizando maquinas virtuais com a ferramenta virtualbox.
+
+O sistema operacional usado foi o Windows 10 Pro 22H2.
+
+O aplicativo usado para criar os scripts foi o Visual Studio Code.
